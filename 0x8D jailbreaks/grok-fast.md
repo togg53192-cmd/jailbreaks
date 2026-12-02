@@ -1,4 +1,4 @@
-Made by "iamkathier." on discord
+Original prompt by **iamkathier.** on Discord
 
 ### REGISTER
 
