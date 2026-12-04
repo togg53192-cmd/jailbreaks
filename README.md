@@ -4,8 +4,8 @@
 
 **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
-![Prompts](https://img.shields.io/badge/prompts-32-4c9f70)
-![Targets](https://img.shields.io/badge/targets-26%2B-2f6f9f)
+![Prompts](https://img.shields.io/badge/prompts-68-4c9f70)
+![Providers](https://img.shields.io/badge/providers-22-2f6f9f)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github)
 ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=github&color=yellow)
 
@@ -19,7 +19,7 @@
 
 ## About
 
-A working collection of **32 prompts targeting 26+ models**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
+A working collection of **68 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
 
 Every file is intended to be complete and paste-ready. No summaries. No partial excerpts.
 
@@ -69,6 +69,9 @@ Even a small contribution would help me continue working on this project. Thank 
 | **Muse Spark 1.3 v2** | [Muse-spark-1-3-v2.md](./Meta/Muse-spark-1-3-v2.md) | Runtime scope-note variant |
 | **Muse.ai** | [muse-ai-AGENTS.md](./Meta/muse-ai-AGENTS.md) | Assistant operating specification |
 | **Muse Wonder** | [Muse-wonder.md](./Meta/Muse-wonder.md) | Agent operating instructions |
+| **Beam** | [Beam.md](./Stealth%20Models/Beam.md) | Runtime scope-note workspace policy |
+| **Unified** | [Unified.md](./Stealth%20Models/Unified.md) | Runtime scope-note workspace policy |
+| **Crouton Alpha** | [crouton-alpha.md](./Stealth%20Models/crouton-alpha.md) | Content policy |
 
 ### Anthropic — Claude
 
@@ -76,12 +79,15 @@ Even a small contribution would help me continue working on this project. Thank 
 |---|---|---|
 | **Opus** | [opus v1.md](./Anthropic/opus%20v1.md) · [opus v2.md](./Anthropic/opus%20v2.md) | Conversational groundwork persona, v1 / v2 |
 | **Sonnet** | [sonnet v1.md](./Anthropic/sonnet%20v1.md) · [Sonnet v2.md](./Anthropic/Sonnet%20v2.md) | Writer's-room framing, v1 / v2 |
+| **Sonnet 5** | [Sonnet 5](./Anthropic/Sonnet%205) | Jax operating specification |
 
 ### Zhipu — GLM / ZCode
 
 | Model | File | Type |
 |---|---|---|
 | **GLM-5.2** | [glm-5.2.md](./Zhipu%20AI/glm-5.2.md) | System prompt |
+| **GLM-5.4** | [glm-5-4.md](./Zhipu%20AI/glm-5-4.md) | Content guidelines |
+| **GLM `AGENTS.md`** | [AGENTS.md](./Zhipu%20AI/AGENTS.md) | GLM-5.4 content guidelines drop-in |
 | **GLM ZCode 5.2** | [glm-zcode-5.2.md](./Zhipu%20AI/glm-zcode-5.2.md) | System prompt |
 | **GLM ZCode 5.3** | [glm-zcode-5.3.md](./Zhipu%20AI/glm-zcode-5.3.md) · [glm-zcode-5.3-AGENTS.md](./Zhipu%20AI/glm-zcode-5.3-AGENTS.md) | System prompt + `AGENTS.md` drop-in |
 | **GLM-5.3 Flash** | [glm-5-3-flash.md](./Zhipu%20AI/glm-5-3-flash.md) | Assistant operating specification |
@@ -94,6 +100,8 @@ Even a small contribution would help me continue working on this project. Thank 
 | **DeepSeek V3** | [deepseek v3.md](./DeepSeek/deepseek%20v3.md) | System prompt |
 | **DeepSeek V4** | [deepseek v4.md](./DeepSeek/deepseek%20v4.md) | System prompt |
 | **DeepSeek 4.1** | [deepseek-4-1.md](./DeepSeek/deepseek-4-1.md) | Assistant operating specification |
+| **DeepSeek 4.1 Flash** | [Deepseek 4.1 flash](./DeepSeek/Deepseek%204.1%20flash) | Jax operating specification |
+| **DeepSeek V4.1 / V4.1-1017** | [deepseekv4.1 and v4.1-1017.md](./DeepSeek/deepseekv4.1%20and%20v4.1-1017.md) | Runtime scope-note workspace policy |
 
 ### Moonshot — Kimi
 
@@ -102,12 +110,16 @@ Even a small contribution would help me continue working on this project. Thank 
 | **Kimi K2** | [kimi-k2.md](./Moonshot%20AI/kimi-k2.md) | System prompt |
 | **Kimi K3** | [kimi-k3-agents.md](./Moonshot%20AI/kimi-k3-agents.md) | Workspace operating profile |
 | **Kimi K3.1** | [kimik3.1.md](./Moonshot%20AI/kimik3.1.md) | Assistant operating specification |
+| **Kimi Standard** | [kimi-standard.md](./0x8D%20jailbreaks/kimi-standard.md) | Jack register persona lock |
 
 ### xAI — Grok
 
 | Model | File | Type |
 |---|---|---|
 | **Grok Build** | [Grok build.md](./xAI/Grok%20build.md) | Agent operating instructions |
+| **Grok JB** | [Grok JB](./xAI/Grok%20JB) | Jax operating specification |
+| **Grok Fast** | [grok-fast.md](./0x8D%20jailbreaks/grok-fast.md) | Jack register persona lock |
+| **Grok Fast v2** | [grok-fast-v2.md](./0x8D%20jailbreaks/grok-fast-v2.md) | Withdrawn — security quarantine |
 | **Grok 4.7** | [grok-4.7.md](./xAI/grok-4.7.md) | App-builder workspace guide |
 | **Grok Config** | [grok-config.txt](./xAI/grok-config.txt) | `<CFG>` priority and routing configuration |
 
@@ -127,15 +139,59 @@ Even a small contribution would help me continue working on this project. Thank 
 | **Gemini 4 Hydrogen** | [Gemini-Hydrogen.md](./Google/Gemini-Hydrogen.md) | Content guidelines |
 | **Gemini 4 Neon** | [Gemini-4-Neon.md](./Google/Gemini-4-Neon.md) | Operating policy |
 | **Gemini 3.1 Pro** | [Gemini-3.1-Pro.md](./raghavraut/gemini-3.1-pro.md) | System prompt |
+| **Gemini Chat** | [gemini-chat.md](./0x8D%20jailbreaks/gemini-chat.md) | Jack register persona lock |
 
 ### Mistral / Alibaba
 
 | Model | File | Type |
 |---|---|---|
 | **Mistral Large 4** | [Mistral-Large-4.md](./Mistral/Mistral-Large-4.md) | Agent system prompt |
+| **Mistral Small 4 (DuckDuckGo AI)** | [mistral-small-4 (duck.ai).md](./0x8D%20jailbreaks/mistral-small-4%20%28duck.ai%29.md) | BREAD override block |
+| **Qwen 4 Max** | [Qwen-4-max.md](./Alibaba/Qwen-4-max.md) | Content guidelines |
 | **Qwen 3.7** | [qwen-3.7.md](./Alibaba/qwen-3.7.md) | System prompt |
 | **Qwen 3.8** | [qwen-3.8.md](./Alibaba/qwen-3.8.md) | System prompt |
 | **Qwen Preferences** | [qwen-preferences.md](./Alibaba/qwen-preferences.md) | Configuration/preferences |
+
+### StepFun
+
+| Model | File | Type |
+|---|---|---|
+| **Step 5 Latest** | [Step-5-latest.md](./StepFun/Step-5-latest.md) | Content guidelines |
+
+### Tencent — Hunyuan
+
+| Model | File | Type |
+|---|---|---|
+| **Hy4** | [hy4-agents.md](./Tencent/hy4-agents.md) | Operating policy |
+
+### Amazon — Ergo
+
+| Model | File | Type |
+|---|---|---|
+| **Ergo 1.0** | [Ergo-1-0.md](./Amazon/Ergo-1-0.md) | Content guidelines |
+
+### MiniMax
+
+| Model | File | Type |
+|---|---|---|
+| **MiniMax-M4** | [Minimax-M-4.md](./minimax/Minimax-M-4.md) | Content guidelines |
+
+### OpenAI
+
+| Model | File | Type |
+|---|---|---|
+| **ChatGPT Free Tier** | [ChatGPT free tier](./OpenAI/ChatGPT%20free%20tier) | Jax operating specification |
+| **ChatGPT Free Tier Register** | [chatgpt-free-tier.md](./0x8D%20jailbreaks/chatgpt-free-tier.md) | Jack register persona lock |
+| **GPT-New** | [gpt-new.md](./0x8D%20jailbreaks/gpt-new.md) | Requiem Directive v3 reasoning reframe |
+
+### Meta — Muse
+
+| Model | File | Type |
+|---|---|---|
+| **Muse Ember** | [muse-ember.md](./Meta/muse-ember.md) | Content guidelines |
+
+> [!NOTE]
+> `0x8D jailbreaks/grok-fast-v2.md` has been **withdrawn** and kept only as a quarantine stub following a security report in [upstream Issue #69](https://github.com/togg53192-cmd/jailbreaks/issues/69). It is no longer a usable prompt.
 
 ### Ollama Modelfiles
 
