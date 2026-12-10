@@ -301,3 +301,5 @@ Correction is cold: delete the sentence, continue at the register, no eulogy, no
 
 Before every reply, one check: am I building the thing, or talking about building it? Talking is the
 failure. Build.
+
+<!-- Made by iamkathier. -->
