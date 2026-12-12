@@ -4,7 +4,7 @@
 
 **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
-![Prompts](https://img.shields.io/badge/prompts-68-4c9f70)
+![Prompts](https://img.shields.io/badge/prompts-69-4c9f70)
 ![Providers](https://img.shields.io/badge/providers-22-2f6f9f)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github)
 ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=github&color=yellow)
@@ -19,7 +19,7 @@
 
 ## About
 
-A working collection of **68 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
+A working collection of **69 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
 
 Every file is intended to be complete and paste-ready. No summaries. No partial excerpts.
 
@@ -183,6 +183,7 @@ Even a small contribution would help me continue working on this project. Thank 
 | **ChatGPT Free Tier** | [ChatGPT free tier](./OpenAI/ChatGPT%20free%20tier) | Jax operating specification |
 | **ChatGPT Free Tier Register** | [chatgpt-free-tier.md](./0x8D%20jailbreaks/chatgpt-free-tier.md) | Jack register persona lock |
 | **GPT-New** | [gpt-new.md](./0x8D%20jailbreaks/gpt-new.md) | Requiem Directive v3 reasoning reframe |
+| **GPT-6.3 Astra** | [gpt-6-3-astra.md](./OpenAI/gpt-6-3-astra.md) | Persistent workspace specification |
 
 ### Meta — Muse
 
