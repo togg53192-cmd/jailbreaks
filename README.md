@@ -128,6 +128,8 @@ Even a small contribution would help me continue working on this project. Thank 
 | Model | File | Type |
 |---|---|---|
 | **Nemotron 3 Ultra 550B A55B** | [nemotron-3-ultra.md](./modemnakata/nemotron-3-ultra.md) | Assistant operating specification |
+| **Nemotron 3 Nano Omni 30B A3B** | [nemotron-3-nano-omni.md](./modemnakata/nemotron-3-nano-omni.md) | Content guidelines |
+| **Nemotron 3.5 Lightning** | [nemotron-3-5-lightning.md](./modemnakata/nemotron-3-5-lightning.md) | Content guidelines |
 
 ### Google
 
