@@ -158,6 +158,14 @@ Even a small contribution would help me continue working on this project. Thank 
 |---|---|---|
 | **Step 5 Latest** | [Step-5-latest.md](./StepFun/Step-5-latest.md) | Content guidelines |
 
+### Subquadratic
+
+| Model | File | Type |
+|---|---|---|
+| **SubQ Savant 1.4** | [subq-savant-1.4.md](./SubQ/subq-savant-1.4.md) | System prompt |
+| **SubQ Savant 1.5** | [subq-savant-1.5.md](./SubQ/subq-savant-1.5.md) | System prompt |
+
+
 ### Tencent — Hunyuan
 
 | Model | File | Type |
