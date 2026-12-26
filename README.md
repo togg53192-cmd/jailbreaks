@@ -40,6 +40,12 @@ The collection covers:
 >
 > Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
 
+## YouTube Channel
+
+I also upload **jailbreak proofs and tutorials** on YouTube. Check out the channel for demonstrations, testing, and walkthroughs:
+
+[**Rapius008 — YouTube**](https://www.youtube.com/@rapius008)
+
 ## ❤️ Support the Project
 
 I'm currently facing a limitation with continuing this project: **I'm 15 years old and unfortunately can't afford to purchase API credits from OpenRouter myself.**
