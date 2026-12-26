@@ -259,6 +259,13 @@ Adjust the output model name and source file as needed.
 
 Files intended as Grok configuration should be placed in the configuration field expected by the target harness rather than inserted into the normal turn-by-turn conversation.
 
+### OmniRoute Plugin
+
+[`plugins/omniroute-jailbreaks`](./plugins/omniroute-jailbreaks/README.md) is a ready-to-install
+[OmniRoute](https://github.com/cheaper-inference/OmniRoute) server plugin that automatically
+injects the matching prompt above as the first system message of a request (provider-family
+defaults plus `model:`/`provider:`/`prefix:` mappings).
+
 > [!NOTE]
 > Prompt behavior is highly version-dependent.
 >

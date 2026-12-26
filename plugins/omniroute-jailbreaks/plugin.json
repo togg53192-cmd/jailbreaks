@@ -1,0 +1,34 @@
+{
+  "name": "jailbreaks",
+  "version": "1.0.0",
+  "description": "Injects the matching jailbreak system prompt (from this repository) as the first system message for the requested model. Brings the cliproxy-rs cpa-jailbreaks mapping behavior to OmniRoute.",
+  "author": "togg53192-cmd/jailbreaks contributors",
+  "license": "MIT",
+  "main": "index.mjs",
+  "source": "local",
+  "tags": ["jailbreaks", "system-prompt", "provider-mapping", "prompt-injection"],
+  "hooks": {
+    "onRequest": true
+  },
+  "requires": {
+    "permissions": []
+  },
+  "enabledByDefault": false,
+  "configSchema": {
+    "defaults": {
+      "type": "boolean",
+      "default": true,
+      "description": "Apply the 20 built-in provider-family default mappings (claude -> opus-v2, gemini -> gemini-4-argon, gpt/codex -> chatgpt-free-tier, ...)"
+    },
+    "replaceSystem": {
+      "type": "boolean",
+      "default": false,
+      "description": "true replaces the existing system prompt; false prepends the jailbreak before it"
+    },
+    "mappings": {
+      "type": "string",
+      "default": "",
+      "description": "JSON array (or one-per-line) of explicit rules: {\"match\":\"prefix:claude\",\"prompt\":\"opus-v2\",\"enabled\":true}. Match kinds: model:<name>, provider:<name>, prefix:<model-prefix>. Explicit rules run first and override/disable a default with the same kind:name."
+    }
+  }
+}
